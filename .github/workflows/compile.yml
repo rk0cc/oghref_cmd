@@ -28,7 +28,7 @@ jobs:
       - name: Compile
         run: dart compile exe bin/oghref_cmd.dart -o dist/oghref_cmd.exe
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: Windows (${{ matrix.arch }})
           path: dist/oghref_cmd.exe
@@ -57,7 +57,7 @@ jobs:
       - name: Compile
         run: dart compile exe bin/oghref_cmd.dart -o dist/oghref_cmd
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: macOS (${{ matrix.arch }})
           path: dist/oghref_cmd
@@ -86,7 +86,7 @@ jobs:
       - name: Compile
         run: dart compile exe bin/oghref_cmd.dart -o dist/oghref_cmd
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: macOS (${{ matrix.arch }})
           path: dist/oghref_cmd
@@ -116,7 +116,7 @@ jobs:
       - name: Compile
         run: dart compile exe bin/oghref_cmd.dart -o dist/oghref_cmd
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: Linux (${{ matrix.arch }})
           path: dist/oghref_cmd
